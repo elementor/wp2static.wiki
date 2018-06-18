@@ -4,6 +4,10 @@ This Wiki helps you to install, configure and use the plugin to get your WordPre
 
 * Installation
   * Pre-requirements
+  * Via the WordPress admin dashboard
+  * Via a ZIP file upload
+  * Via the latest development version
+  * Installing a previous official release
 * Configuration
   * Base URL
   * Override Output Directory 
