@@ -2,7 +2,7 @@
 
 This Wiki helps you to install, configure and use the plugin to get your WordPress site serving faster and more securely. For help with anything not covered in the Wiki, please email the lead developer, [Leon Stafford](mailto:leonstafford@protonmail.com), for assistance.
 
-* [Installation](/installation)
+* [Installation](./installation)
   * Pre-requirements
   * Via the WordPress admin dashboard
   * Via a ZIP file upload
