@@ -12,4 +12,6 @@ This Wiki helps you to install, configure and use the plugin to get your WordPre
   * Base URL
   * Override Output Directory 
 * Optimising your site for static output
+  * Complimentary plugins
+    * CSS/JS/HTML minification
 * Troubleshooting
