@@ -1,8 +1,4 @@
-Notes for WP2Static development
-
-# Release process
-
-Scenario: Current `develop` branch is at `7.1.7-dev` and we want to release it as `7.1.7`
+_Scenario: Current `develop` branch is at `7.1.7-dev` and we want to release it as `7.1.7`_
 
 
  - `rm -Rf vendor && rm composer.lock && composer install && composer run-script test`
