@@ -4,7 +4,7 @@ _Scenario: Current `develop` branch is at `7.1.7-dev` and we want to release it 
  - `rm -Rf vendor && rm composer.lock && composer install && composer run-script test`
  - `commit -m "update dependencies"`
  - `git push`
- - ensure `CHANGELOG.md` contains all the relevant [changes since the previous release](https://github.com/leonstafford/wp2static/compare/7.1.6...develop) 
+ - ensure `CHANGELOG.md` contains all the relevant [changes since the previous release](https://github.com/leonstafford/wp2static/compare/7.1.6...develop). Ensure mentions for reporters/contributors
  - commit + push any changes to `CHANGELOG.md`
  - `git checkout master`
  - `git reset --hard develop`
