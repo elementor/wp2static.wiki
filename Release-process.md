@@ -32,6 +32,16 @@ _Scenario: Current `develop` branch is at `7.1.7-dev` and we want to release it 
 
 ## Post-release process
 
+### new Lokl release
+
 (This would preferably be done pre-release, but may be deferred when we want to push out a new WP2Static core verison quickly)
 
 Run the Lokl script to pull and build latest from WP2Static core and add-on sources. Build new base image and ensure that core and all addons activate without error. Smoke test simple deployment to ZIP/Netlify and ensure homepage and subpages are loading fine.
+
+### Release notification email
+
+For significant releases, import latest purchaser emails from Stripe into Customer.io, adding to license holder segment. Send email including the changelogs since previous release.
+
+Tweet release announcement, linking to release page on GitHub.
+
+ 
